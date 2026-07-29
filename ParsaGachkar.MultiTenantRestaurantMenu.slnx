@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/ParsaGachkar.MultiTenantRestaurantMenu.Core/">
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Application.Shared/ParsaGachkar.MultiTenantRestaurantMenu.Application.Shared.csproj" />
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Application/ParsaGachkar.MultiTenantRestaurantMenu.Application.csproj" />
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Domain.Shared/ParsaGachkar.MultiTenantRestaurantMenu.Domain.Shared.csproj" />
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Domain/ParsaGachkar.MultiTenantRestaurantMenu.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/ParsaGachkar.MultiTenantRestaurantMenu.Infrastructure/">
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Infrastructure/ParsaGachkar.MultiTenantRestaurantMenu.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/ParsaGachkar.MultiTenantRestaurantMenu.Web/">
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Web/ParsaGachkar.MultiTenantRestaurantMenu.Web.Client/ParsaGachkar.MultiTenantRestaurantMenu.Web.Client.csproj" />
+    <Project Path="src/ParsaGachkar.MultiTenantRestaurantMenu.Web/ParsaGachkar.MultiTenantRestaurantMenu.Web/ParsaGachkar.MultiTenantRestaurantMenu.Web.csproj" />
+  </Folder>
+</Solution>
